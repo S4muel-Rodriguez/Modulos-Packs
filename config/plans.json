@@ -1,0 +1,15 @@
+{
+  "Esencial": {
+    "descripcion": "Stock + ventas básicas + roles (dueño/supervisor/staff) + web pública simple.",
+    "incluye": ["Productos y variantes", "Pedidos básicos", "Paneles internos", "Inicio/Acerca/Contacto"],
+    "extras_opcionales": ["Alertas de stock", "Reportes de ventas", "Materia prima"]
+  },
+  "Premium": {
+    "descripcion": "Todo lo Esencial + reportes + alertas + catálogo público mejorado.",
+    "incluye": ["Reportes y KPIs", "Alertas configurables", "Catálogo público expandido"]
+  },
+  "Élite": {
+    "descripcion": "Todo lo Premium + multi-sucursal + reglas avanzadas + flujos de aprobación.",
+    "incluye": ["Sucursales", "Roles finos", "Workflows avanzados"]
+  }
+}

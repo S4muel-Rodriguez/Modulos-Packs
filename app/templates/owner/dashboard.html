@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1>Panel del Dueño</h1>
+  <ul>
+    <li>Ventas hoy: {{ kpis.ventas_hoy }}</li>
+    <li>Alertas de stock bajo: {{ kpis.stock_bajo }}</li>
+    <li>Productos activos: {{ kpis.productos_activos }}</li>
+  </ul>
+{% endblock %}
